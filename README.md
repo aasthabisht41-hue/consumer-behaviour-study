@@ -34,6 +34,9 @@ src/generate_data.py    sample data
 sql/queries.sql         SQL analysis
 assets/style.css        beige and brown theme
 ```
+<img width="1920" height="874" alt="Screenshot (31)" src="https://github.com/user-attachments/assets/72a51d37-59c8-47ac-949d-3b94b8e67d05" />
+<img width="1920" height="870" alt="Consumer Behaviour Study - Google Chrome 25-12-2026 14_28_39" src="https://github.com/user-attachments/assets/9052a63c-25df-40dc-a442-7117bd960637" />
+
 
 ## Limitations
 Self-reported answers, a non-random sample unless designed otherwise, and correlation rather than causation. Segment numbers can change when filters change.
